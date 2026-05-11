@@ -1,0 +1,117 @@
+Linux Commend
+What is Linux :- Linux is an open source operating system kernel created by Linus Torvalds.
+1.	It is foundation of of many operating system (“Distros” like :-  Distributions)
+Like:- Ubuntu, CentOs, Red Hat, Debian and Alpine
+2.	Linux is free highly customizable and Designed for stability and performance and highly Secured
+Uses of Linux in DevOps
+I.	Server & Infrastructure management
+II.	Shell scripting & Automation
+III.	Containerization (Like :- Docker and Kubernetes)
+IV.	CI/CD Pipeline [CI:-Continuous Integration & CD:- Continuous Delivery or Continuous Deployment] 
+V.	Networking & Security
+VI.	Monitoring & Logging
+Command in Linux
+1)	Ls:- Use for Showing List in linux folder & files
+2)	Ls -a :- Use for showing hidden folder & files
+3)	Ls -lh :- For showing files & folder size and date and time when the time it’s create
+4)	touch Rohit.txt :- use For create file in linux 
+5)	 cat Rohit.txt :- use for show contant on the files
+6)	Whoami :- To find for the user
+7)	Pwd :-parent working directory
+8)	mkdir rohit :- use for create Folder & file
+9)	 mkdir rohit:- Another file is created while the file is still there.
+10)	Cd:- Change directory
+11)	Cd ~ :- to come out at once
+12)	vim Rohit.txt :- For write content in the files
+use I to write content and use esc and press shift + : w q
+ctrl +z :- exit from the without write any content
+13. chmod +x files :- For show contents everyone
+14..\ filesName :- 
+15. cat /etc/passwd :- How many user are there
+16. cat /etc/passwd | wc -l  (| pipe symble)
+17. cat /etc/group :- How many group
+18.cat /etc/group | wc -l :-  how many group
+19. groups :- For show groups 
+
+20. sudo useradd demo :- For add user name
+21. sudo useradd name :- How to create user
+22. sudo passwd user_name :- How to create password
+23.sudo groupadd developers
+24. sudo usermod -aG jisme add hona hai  kisko add karna hai
+25.id filename :- For show id 
+26.groups filename :- kisne kis ko join kiya hai
+27.sudo userdel user name :- Delete user from directoty
+28.sudo groupdel username :- Delete from group
+28. sudo gpasswd -d user name , groups name :- remove from group
+
+
+
+
+
+
+Permission in Linux
+In linux permissions control who can read, Write and Execute files and directories . These are the core part to system security.
+
+Types of permission :- 
+Each files/directory has three types of permissions :-
+3.	Read (r)   :- View Contents
+4.	Write (w)  :- Modify Contents
+5.	Execute(x)  :- run files / Access directory.
+Permission Categories :-
+Permission are assign into three groups :-
+1.	User (u) :- file owner
+2.	Group (g) :- Groups members
+3.	Other (o) :- Everyone else
+Permission Identity :- 
+Files :  -rwxr-xr-x :-
+Directory (d) :  drwxr-xr-x
+Owner files
+( - ):  File
+( R ): Read
+(W) : Write
+(X) : Execute 
+Groups file
+(R) :-read
+(X) :-Execute
+Other  files
+(R) :- Read
+(X) :- Execute
+-rwxr - xr--r
+Owner : -read, write execute
+Groups : - read, execute
+Other : -read
+
+Numeric permission : -
+Each permission number  has a number :- 
+1.	R= 4
+2.	W= 2
+3.	X = 1
+
+Example : -
+Rwx (4 + 2 + 1) = 7
+Rw (4 + 2) = 6
+R-x : -5
+R -- : -4
+
+Chmod 755 .dev.pem
+1.	Owner :- 7 (rwx)
+2.	Groups:- 5 (rx)
+3.	Other : - 5(rx)
+
+Changing permission :-
+Chmod u+x files.sh :-> Add Execute for user
+Chmod g+w files.sh :-> Add write for groups
+Chmod o=r files.sh :-> set other for  read only
+
+Chmod u-x files.sh :-> remove Execute for user
+Chmod g-w files.sh :-> ramove write for groups
+
+
+Chmod 644 files.txt 
+
+Changing Owner :-  
+
+
+
+
+
